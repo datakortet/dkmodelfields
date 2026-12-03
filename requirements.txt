@@ -1,4 +1,4 @@
-Django==5.2.19
+Django==5.2.20
 django-localflavor==5.1
 dk>=1.0.2
 future==1.0.0
