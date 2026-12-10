@@ -3,6 +3,6 @@ django-localflavor==5.1
 dk>=1.0.2
 future==1.0.0
 py==1.11.0
-pytest-django==4.8.0
+pytest-django==4.14.0
 ttcal>=1.0.2
 
